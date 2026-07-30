@@ -10,6 +10,7 @@
         "generate-audio": "node scripts/generate-audio.js"
     },
     "dependencies": {
+        "@vercel/analytics": "^2.0.1",
         "feed": "4.2.2",
         "gray-matter": "4.0.3",
         "lucide-react": "0.511.0",
@@ -35,4 +36,3 @@
         "typescript": "5.8.3"
     }
 }
-
